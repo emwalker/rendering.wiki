@@ -6,7 +6,7 @@ Possible HTML parsers:
 * https://github.com/cloudflare/lol-html
 * https://github.com/untitaker/html5gum
 * https://github.com/tafia/quick-xml
-* https://github.com/RazrFalcon/xmlparser
+* https://github.com/RazrFalcon/xmlparser (actually a tokenizer; would need to write the parser)
 
 Possible JS engines:
 * https://github.com/boa-dev/boa
