@@ -5,3 +5,7 @@ Possible HTML parsers:
 * https://github.com/servo/html5ever
 * https://github.com/cloudflare/lol-html
 * https://github.com/untitaker/html5gum
+
+Possible JS engines:
+* https://github.com/boa-dev/boa
+* https://github.com/denoland/rusty_v8
