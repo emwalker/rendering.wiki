@@ -9,3 +9,13 @@ Possible HTML parsers:
 Possible JS engines:
 * https://github.com/boa-dev/boa
 * https://github.com/denoland/rusty_v8
+
+## Related projects
+
+### Servo
+
+A lot of time and skill has gone into [Servo](https://github.com/servo/servo), but it's not what I'm thinking of here.  It's a pretty massive, top-down project, focusing on fleshing out a fully-fledged browser with all of the bells and whistles.  It is not focused on being pure-Rust, nor does it pay close attention to details like a smooth rendering experience.  There are thousands of open bugs.  Many of the libraries that it relies upon are Mozilla/Servo-specific, an approach that has its benefits, but might miss some insights from the Rust ecosystem.  For a new browser, I'm thinking of something that starts out small and keeps a focus on quality, gradually expanding functionality.
+
+### Gosub
+
+The [Gosub project](https://github.com/gosub-io/gosub-engine) is a noble effort, and I wish them the best of luck.  But in pursuit of learning, they're focused on rewriting everything from scratch, and they do not prioritize drawing from existing libraries in the Rust ecosystem.
