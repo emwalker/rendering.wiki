@@ -10,6 +10,8 @@ Possible HTML5 parsers:
 
 Possible layout libraries:
 * https://github.com/DioxusLabs/taffy
+* https://gitlab.com/john_t/layout-engine
+* https://github.com/nicopap/cuicui_layout
 
 Possible CSS parsers:
 * https://github.com/servo/rust-cssparser
