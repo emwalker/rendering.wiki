@@ -8,6 +8,13 @@ Possible HTML parsers:
 * https://github.com/tafia/quick-xml
 * https://github.com/RazrFalcon/xmlparser (actually a tokenizer; would need to write the parser)
 
+Possible CSS libraries:
+* https://github.com/DioxusLabs/taffy
+* https://github.com/linebender/simplecss
+* https://github.com/rs-tml/rcss
+* https://gitlab.com/MAlrusayni/css-style
+* https://github.com/servo/rust-cssparser
+
 Possible JS engines:
 * https://github.com/boa-dev/boa
 * https://github.com/denoland/rusty_v8
