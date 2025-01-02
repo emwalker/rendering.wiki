@@ -8,8 +8,10 @@ Possible HTML5 parsers:
 * https://github.com/tafia/quick-xml
 * https://github.com/RazrFalcon/xmlparser (actually a tokenizer; would need to write the parser)
 
-Possible CSS libraries:
+Possible layout libraries:
 * https://github.com/DioxusLabs/taffy
+
+Possible CSS parsers:
 * https://github.com/servo/rust-cssparser
 * https://github.com/linebender/simplecss
 * https://github.com/rs-tml/rcss
