@@ -8,6 +8,9 @@ Possible HTML5 parsers:
 * https://github.com/tafia/quick-xml
 * https://github.com/RazrFalcon/xmlparser (actually a tokenizer; would need to write the parser)
 
+Possible DOM implementations:
+* https://github.com/fitzgen/dodrio
+
 Possible layout libraries:
 * https://github.com/DioxusLabs/taffy
 * https://gitlab.com/john_t/layout-engine
