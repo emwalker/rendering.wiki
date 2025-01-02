@@ -10,10 +10,10 @@ Possible HTML5 parsers:
 
 Possible CSS libraries:
 * https://github.com/DioxusLabs/taffy
+* https://github.com/servo/rust-cssparser
 * https://github.com/linebender/simplecss
 * https://github.com/rs-tml/rcss
 * https://gitlab.com/MAlrusayni/css-style
-* https://github.com/servo/rust-cssparser
 
 Possible JS engines:
 * https://github.com/boa-dev/boa
