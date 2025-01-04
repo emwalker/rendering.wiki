@@ -2,7 +2,6 @@ This repo explores what it might look like to stitch together a simple webview c
 
 Possible HTML5 parsers:
 * https://github.com/servo/html5ever (tree-builder tests passing)
-* https://github.com/y21/tl
 * https://github.com/cloudflare/lol-html
 * https://github.com/untitaker/html5gum
 * https://github.com/tafia/quick-xml
@@ -25,6 +24,9 @@ Possible CSS parsers:
 Possible JS engines:
 * https://github.com/boa-dev/boa
 * https://github.com/denoland/rusty_v8
+
+Projects that were explored:
+* https://github.com/y21/tl (no support for namespaces)
 
 ## Related projects
 
