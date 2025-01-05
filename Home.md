@@ -29,7 +29,6 @@ Projects that were explored:
 * https://github.com/cloudflare/lol-html (only supports html, svg and math namespaces)
 * https://github.com/untitaker/html5gum (tokenizer, and [only intended for simple scraping applications](https://github.com/untitaker/html5gum/blob/main/examples/tokenize_with_state_switches.rs))
 * https://github.com/tafia/quick-xml (got pretty far, but it's not clear how to get fragment parsing working)
-* Making a Rust wrapper for the [WebKit tokenizer](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp)  (Rust/C interop feels like a footgun in this specific case)
 
 ## Related projects
 
@@ -40,3 +39,7 @@ A lot of time and skill has gone into [Servo](https://github.com/servo/servo), b
 ### Gosub
 
 The [Gosub project](https://github.com/gosub-io/gosub-engine) is a noble effort, and I wish them the best of luck.  But in pursuit of learning, they're focused on rewriting everything from scratch, and they do not prioritize drawing from existing libraries in the Rust ecosystem.
+
+### WebKit
+
+It might be possible to use some of the [low-level WebKit code](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp).  But the subtleties of Rust/C interop feel especially risky here, given how complex browsers are, and given how much of a target browsers are.
