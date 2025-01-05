@@ -3,7 +3,6 @@ This repo explores what it might look like to stitch together a simple webview c
 Possible HTML5 tokenizers/parsers/tree builders:
 * https://github.com/servo/html5ever (tree-builder tests passing)
 * https://github.com/RazrFalcon/xmlparser
-* Make a Rust wrapper for the [WebKit tokenizer](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp)
 * Make an alternative to the html5ever tokenizer that has the same feature set
 
 Possible DOM implementations:
@@ -30,6 +29,7 @@ Projects that were explored:
 * https://github.com/cloudflare/lol-html (only supports html, svg and math namespaces)
 * https://github.com/untitaker/html5gum (tokenizer, and [only intended for simple scraping applications](https://github.com/untitaker/html5gum/blob/main/examples/tokenize_with_state_switches.rs))
 * https://github.com/tafia/quick-xml (got pretty far, but it's not clear how to get fragment parsing working)
+* Making a Rust wrapper for the [WebKit tokenizer](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp)  (Rust/C interop feels like a footgun in this specific case)
 
 ## Related projects
 
