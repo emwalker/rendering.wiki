@@ -42,4 +42,4 @@ The [Gosub project](https://github.com/gosub-io/gosub-engine) is a noble effort,
 
 ### WebKit
 
-It might be possible to use some of the [low-level WebKit code](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp).  But the subtleties of Rust/C interop feel especially risky here, given how complex browsers are, and given how much of a target browsers are.
+It might be possible to use some of the [low-level WebKit code](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp).  But the subtleties of Rust/C interop feel especially risky here, given how complex browsers are, and given how much attention browsers are given.
