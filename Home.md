@@ -26,7 +26,7 @@ Possible JS engines:
 Projects that were explored:
 * https://github.com/y21/tl (no support for namespaces)
 * https://github.com/cloudflare/lol-html (only supports html, svg and math namespaces by way of an enum)
-* https://github.com/untitaker/html5gum (tokenizer, and [only intended for simple scraping applications](https://github.com/untitaker/html5gum/blob/main/examples/tokenize_with_state_switches.rs))
+* https://github.com/untitaker/html5gum ([only intended for simple scraping applications](https://github.com/untitaker/html5gum/blob/main/examples/tokenize_with_state_switches.rs))
 * https://github.com/tafia/quick-xml (got pretty far, but it's not clear how to get fragment parsing working)
 * https://github.com/RazrFalcon/xmlparser (doesn't look like there is a permissive parsing mode, and it's not clear how to use the fragment parsing without a complete input `&str`)
 
