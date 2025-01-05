@@ -3,7 +3,7 @@ This repo explores what it might look like to stitch together a simple webview c
 Possible HTML5 tokenizers/parsers/tree builders:
 * https://github.com/servo/html5ever (tree-builder tests passing)
 * https://github.com/RazrFalcon/xmlparser
-* Make an alternative to the html5ever tokenizer that has the same feature set (namespaces, fragment parsing, most of the HTML5 state machine)
+* Make an alternative to the html5ever tokenizer that has the same feature set (namespaces, stream parsing, fragment parsing, most of the HTML5 state machine)
 
 Possible DOM implementations:
 * [RcDom](https://docs.rs/markup5ever_rcdom/latest/markup5ever_rcdom/struct.RcDom.html) (tree-builder tests passing)
