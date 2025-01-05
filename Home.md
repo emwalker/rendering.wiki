@@ -34,7 +34,7 @@ Projects that were explored:
 
 ### Servo
 
-A lot of time and skill have gone into [Servo](https://github.com/servo/servo), but it's not what I'm thinking of here.  It's a pretty massive, top-down project, focusing on fleshing out a fully-fledged browser with all of the bells and whistles.  It is not focused on being pure-Rust, nor does it pay close attention to details like a smooth rendering experience.  There are thousands of open issues.  Many of the libraries that it relies upon are Mozilla/Servo-specific, an approach that has its benefits, but might miss some insights from the Rust ecosystem.  For a new browser, I'm thinking of something that starts out small and keeps a focus on quality, and then gradually expanding from there.
+A lot of time and skill have gone into [Servo](https://github.com/servo/servo), but it's not what I'm thinking of here.  It's a pretty massive, top-down project, focusing on fleshing out a fully-fledged browser with all of the bells and whistles.  It is not focused on being pure-Rust, nor does it pay close attention to details like a smooth rendering experience.  There are thousands of open issues.  Many of the libraries that it relies upon are Mozilla/Servo-specific, an approach that has its benefits, but might miss some insights from the Rust ecosystem.  For a new browser, I'm thinking of something that starts out small and keeps a focus on quality, and then gradually expands from there.
 
 ### Gosub
 
