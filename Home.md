@@ -7,6 +7,7 @@ Possible HTML5 tokenizers/parsers/tree builders:
 * Make an alternative to the html5ever tokenizer that has the same feature set
 
 Possible DOM implementations:
+* [RcDom](https://docs.rs/markup5ever_rcdom/latest/markup5ever_rcdom/struct.RcDom.html) (tree-builder tests passing)
 * https://github.com/fitzgen/dodrio
 
 Possible layout libraries:
