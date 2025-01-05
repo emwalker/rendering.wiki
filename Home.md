@@ -2,6 +2,7 @@ This repo explores what it might look like to stitch together a simple webview c
 
 Possible HTML5 tokenizers/parsers/tree builders:
 * https://github.com/servo/html5ever (tree-builder tests passing)
+* https://github.com/KWARC/rust-libxml
 * Make an alternative to the html5ever tokenizer/parser combo that has the same feature set (namespaces, stream parsing, fragment parsing, most of the HTML5 state machine)
 
 Possible DOM implementations:
