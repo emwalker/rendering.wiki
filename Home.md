@@ -3,7 +3,7 @@ This repo explores what it might look like to stitch together a simple webview c
 Possible HTML5 parsers:
 * https://github.com/servo/html5ever (tree-builder tests passing)
 * https://github.com/RazrFalcon/xmlparser
-* Find/add a Rust wrapper around the [WebKit tokenizer](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp)
+* Make a Rust wrapper for the [WebKit tokenizer](https://github.com/WebKit/webkit/blob/main/Source/WebCore/html/parser/HTMLTokenizer.cpp)
 * Make an alternative to the html5ever tokenizer that has the same feature set
 
 Possible DOM implementations:
