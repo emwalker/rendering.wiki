@@ -2,7 +2,6 @@ This repo explores what it might look like to stitch together a simple webview c
 
 Possible HTML5 tokenizers/parsers/tree builders:
 * https://github.com/servo/html5ever (tree-builder tests passing)
-* https://github.com/RazrFalcon/xmlparser
 * Make an alternative to the html5ever tokenizer/parser combo that has the same feature set (namespaces, stream parsing, fragment parsing, most of the HTML5 state machine)
 
 Possible DOM implementations:
@@ -29,6 +28,7 @@ Projects that were explored:
 * https://github.com/cloudflare/lol-html (only supports html, svg and math namespaces)
 * https://github.com/untitaker/html5gum (tokenizer, and [only intended for simple scraping applications](https://github.com/untitaker/html5gum/blob/main/examples/tokenize_with_state_switches.rs))
 * https://github.com/tafia/quick-xml (got pretty far, but it's not clear how to get fragment parsing working)
+* https://github.com/RazrFalcon/xmlparser (no way to enable lax parsing mode, and it's not clear how to use the fragment parsing mode without a complete input document)
 
 ## Related projects
 
