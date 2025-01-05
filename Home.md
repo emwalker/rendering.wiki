@@ -2,7 +2,6 @@ This repo explores what it might look like to stitch together a simple webview c
 
 Possible HTML5 parsers:
 * https://github.com/servo/html5ever (tree-builder tests passing)
-* https://github.com/tafia/quick-xml
 * https://github.com/RazrFalcon/xmlparser
 
 Possible DOM implementations:
@@ -27,6 +26,7 @@ Projects that were explored:
 * https://github.com/y21/tl (no support for namespaces)
 * https://github.com/cloudflare/lol-html (only supports html, svg and math namespaces)
 * https://github.com/untitaker/html5gum (tokenizer, and [only intended for simple scraping applications](https://github.com/untitaker/html5gum/blob/main/examples/tokenize_with_state_switches.rs))
+* https://github.com/tafia/quick-xml (got pretty far, but it's not clear how to get fragment parsing working)
 
 ## Related projects
 
